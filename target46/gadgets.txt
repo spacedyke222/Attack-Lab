@@ -1,0 +1,46 @@
+0000000000402677 <start_farm>:
+  402677:	f3 0f 1e fa          	endbr64 
+  40267b:	b8 01 00 00 00       	mov    $0x1,%eax
+  402680:	c3                   	ret    
+
+0000000000402681 <setval_253>:
+  402681:	f3 0f 1e fa          	endbr64 
+  402685:	c7 07 48 89 c7 c3    	movl   $0xc3c78948,(%rdi)
+  40268b:	c3                   	ret    
+
+000000000040268c <addval_280>:
+  40268c:	f3 0f 1e fa          	endbr64 
+  402690:	8d 87 c8 89 c7 90    	lea    -0x6f387638(%rdi),%eax
+  402696:	c3                   	ret    
+
+0000000000402697 <setval_461>:
+  402697:	f3 0f 1e fa          	endbr64 
+  40269b:	c7 07 76 58 90 c3    	movl   $0xc3905876,(%rdi)
+  4026a1:	c3                   	ret    
+
+00000000004026a2 <getval_159>:
+  4026a2:	f3 0f 1e fa          	endbr64 
+  4026a6:	b8 b5 4d 18 90       	mov    $0x90184db5,%eax
+  4026ab:	c3                   	ret    
+
+00000000004026ac <getval_121>:
+  4026ac:	f3 0f 1e fa          	endbr64 
+  4026b0:	b8 48 89 c7 c1       	mov    $0xc1c78948,%eax
+  4026b5:	c3                   	ret    
+
+00000000004026b6 <setval_391>:
+  4026b6:	f3 0f 1e fa          	endbr64 
+  4026ba:	c7 07 48 89 c7 90    	movl   $0x90c78948,(%rdi)
+  4026c0:	c3                   	ret    
+
+00000000004026c1 <getval_227>:
+  4026c1:	f3 0f 1e fa          	endbr64 
+  4026c5:	b8 58 90 c7 ff       	mov    $0xffc79058,%eax
+  4026ca:	c3                   	ret    
+
+00000000004026cb <getval_399>:
+  4026cb:	f3 0f 1e fa          	endbr64 
+  4026cf:	b8 e2 f0 4d 58       	mov    $0x584df0e2,%eax
+  4026d4:	c3                   	ret    
+
+00000000004026d5 <mid_farm>:
